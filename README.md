@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi, I'm Pradnya Naik 👋
 
-<!--
-**Pradnya274/Pradnya274** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Computer Science Engineering Graduate | Business Analyst | Functional Analyst | AI Enthusiast
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a 2026 Computer Science Engineering graduate with a CGPA of 9.15/10, interested in technology, business analysis, software development and data-driven solutions.
+
+## About Me
+- 🎓 B.E. Computer Science Engineering Graduate (2026)
+- 💼 Completed a 6-month Business Analyst internship
+- 📊 Interested in Business Analysis, Functional Analysis and Product Management
+- 📝 Requirements gathering, documentation, process mapping and UAT
+- 🤖 Learning Artificial Intelligence and Agentic AI
+
+## Technical Skills
+- **Programming:** Python, Java, JavaScript, SQL
+- **Frontend:** HTML, CSS, ReactJS
+- **Backend:** NodeJS, Python Flask
+- **Database:** MySQL
+- **Analytics:** Excel, Power BI
+- **Tools:** Jira, Zoho CRM, Miro, Postman, Git, GitHub
+
+## My Projects
+1. House Price Prediction
+2. Assured Contract Farming System for Stable Market Access
+3. AI Resume Hub
+4. Cybercrime Reporting and Awareness Portal
+
+## Connect With Me
+- LinkedIn: https://linkedin.com/in/pradnya-naik-4b92052b3
+- GitHub: https://github.com/Pradnya274
